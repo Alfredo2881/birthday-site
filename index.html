@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<div class="container">
+  <h1>🎉 Happy Birthday! 🎉</h1>
+  <div id="password-section">
+    <p>Enter the secret password to unlock your surprise:</p>
+    <input type="password" id="password-input" placeholder="Enter password">
+    <button onclick="checkAccess()">Unlock</button>
+    <p id="password-message"></p>
+  </div>
+  <div id="video-section">
+    <p>🎁 Surprise! 🎁</p>
+    <video controls id="birthday-video" width="600">
+      <source src="/uploads/video.mp4" type="video/mp4">
+    </video>
+    <h2>💖 Wishing you the happiest birthday! 💖</h2>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
